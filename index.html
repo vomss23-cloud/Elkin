@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elkin Rubiano — Entrenador de Porteros &amp; Formador Deportivo</title>
+<meta name="description" content="Elkin Rubiano. Entrenador de porteros y formador deportivo en Envigado, Antioquia. Bombero profesional. Disciplina, liderazgo y formación integral del futbolista.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Libre+Franklin:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230D0D0F'/%3E%3Ctext x='50' y='68' font-size='55' fill='%23C9A227' text-anchor='middle' font-family='Georgia'%3EER%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#inicio" class="nav__brand">
+      <span class="crest" aria-hidden="true">
+        <svg viewBox="0 0 60 68"><path d="M30 1 L58 12 V32 C58 50 46 61 30 67 C14 61 2 50 2 32 V12 Z"/><text x="30" y="42" text-anchor="middle">ER</text></svg>
+      </span>
+      <span class="nav__name">ELKIN<em>RUBIANO</em></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#filosofia">Filosofía</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#metodologia">Metodología</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#legado">Mi legado</a>
+      <a href="#contacto" class="nav__cta">Contacto</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero__field" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <div class="hero__copy" data-reveal>
+      <p class="eyebrow">Envigado · Antioquia · Colombia</p>
+      <h1 class="hero__title">ELKIN<br><span>RUBIANO</span></h1>
+      <p class="hero__role">Entrenador de porteros&nbsp;·&nbsp;Formador de jugadores&nbsp;·&nbsp;Bombero profesional</p>
+      <p class="hero__quote">&ldquo;Formando personas, desarrollando futbolistas y enseñando a los arqueros a volar hacia sus sueños.&rdquo;</p>
+      <div class="hero__actions">
+        <a href="#metodologia" class="btn btn--primary">Conoce mi metodología y trabajo</a>
+        <a href="https://wa.me/573504205333" target="_blank" rel="noopener" class="btn btn--ghost">Escríbeme por WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero__art" data-reveal>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <!-- Ilustración estilo anime/manga del entrenador -->
+      <svg class="coach-art" viewBox="0 0 480 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración estilo anime de Elkin Rubiano como entrenador">
+        <defs>
+          <radialGradient id="ringGrad" cx="50%" cy="40%" r="65%">
+            <stop offset="0%" stop-color="#3a1418"/>
+            <stop offset="100%" stop-color="#0d0d0f"/>
+          </radialGradient>
+          <linearGradient id="jacketGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#8d1419"/>
+            <stop offset="100%" stop-color="#5c0d10"/>
+          </linearGradient>
+          <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#e3a679"/>
+            <stop offset="100%" stop-color="#c8865c"/>
+          </linearGradient>
+          <linearGradient id="hairGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#2b2320"/>
+            <stop offset="100%" stop-color="#120e0c"/>
+          </linearGradient>
+        </defs>
+
+        <circle cx="240" cy="300" r="270" fill="url(#ringGrad)"/>
+        <circle class="ring-line" cx="240" cy="300" r="255" fill="none" stroke="#C9A227" stroke-width="1.4" opacity="0.5"/>
+        <circle class="ring-line ring-line--2" cx="240" cy="300" r="225" fill="none" stroke="#8A8D91" stroke-width="0.8" opacity="0.35"/>
+
+        <!-- torso / jacket -->
+        <path d="M120 600 L130 430 C150 380 195 360 240 360 C285 360 330 380 350 430 L360 600 Z" fill="url(#jacketGrad)"/>
+        <path d="M150 600 L158 440 C172 410 205 396 240 396 C275 396 308 410 322 440 L330 600 Z" fill="#0D0D0F" opacity="0.9"/>
+        <path d="M205 600 L212 450 L240 470 L268 450 L275 600 Z" fill="#F5F4F2"/>
+        <path d="M225 455 L240 470 L255 455 L240 600 Z" fill="#C9A227" opacity="0.9"/>
+        <!-- collar -->
+        <path d="M180 392 L240 430 L300 392 L286 368 L240 392 L194 368 Z" fill="#0D0D0F"/>
+        <!-- whistle cord -->
+        <path d="M210 398 C220 430 225 455 232 468" fill="none" stroke="#C9A227" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="233" cy="471" r="7" fill="#C9A227"/>
+        <!-- shoulders crest -->
+        <path d="M150 420 L120 460 L138 472 L168 432 Z" fill="#C9A227" opacity="0.85"/>
+        <path d="M330 420 L360 460 L342 472 L312 432 Z" fill="#C9A227" opacity="0.85"/>
+
+        <!-- neck -->
+        <path d="M212 350 L212 392 L268 392 L268 350 Z" fill="url(#skinGrad)"/>
+
+        <!-- head -->
+        <ellipse cx="240" cy="270" rx="92" ry="100" fill="url(#skinGrad)"/>
+        <!-- ears -->
+        <ellipse cx="150" cy="278" rx="12" ry="18" fill="#c8865c"/>
+        <ellipse cx="330" cy="278" rx="12" ry="18" fill="#c8865c"/>
+
+        <!-- hair -->
+        <path d="M150 250 C140 170 190 130 240 130 C292 130 340 170 330 252 C322 222 300 232 296 200 C270 222 220 222 196 196 C188 224 162 220 150 250 Z" fill="url(#hairGrad)"/>
+        <path d="M150 250 C146 236 150 222 158 214 C150 232 154 248 160 256 Z" fill="#120e0c"/>
+        <path d="M330 252 C334 238 330 224 322 216 C330 234 326 250 320 258 Z" fill="#120e0c"/>
+
+        <!-- eyebrows -->
+        <path d="M190 246 C204 236 222 236 234 244" fill="none" stroke="#2a201c" stroke-width="6" stroke-linecap="round"/>
+        <path d="M246 244 C258 236 276 236 290 246" fill="none" stroke="#2a201c" stroke-width="6" stroke-linecap="round"/>
+
+        <!-- eyes (anime style) -->
+        <path d="M196 262 C206 254 224 254 234 263 C224 274 206 274 196 262 Z" fill="#fff"/>
+        <path d="M246 263 C256 254 274 254 284 262 C274 274 256 274 246 263 Z" fill="#fff"/>
+        <circle cx="219" cy="263" r="8.5" fill="#241510"/>
+        <circle cx="263" cy="263" r="8.5" fill="#241510"/>
+        <circle cx="216" cy="260" r="2.4" fill="#fff"/>
+        <circle cx="260" cy="260" r="2.4" fill="#fff"/>
+
+        <!-- nose / mouth -->
+        <path d="M240 270 L233 296 C237 300 244 300 248 296" fill="none" stroke="#a36a45" stroke-width="3" stroke-linecap="round"/>
+        <path d="M218 318 C228 326 252 326 262 318" fill="none" stroke="#7a4327" stroke-width="4" stroke-linecap="round"/>
+
+        <!-- jaw shading -->
+        <path d="M150 270 C150 320 185 358 240 360 C295 358 330 320 330 270" fill="none" stroke="#a96f48" stroke-width="2" opacity="0.4"/>
+
+        <!-- crossed arms -->
+        <path d="M118 600 L100 470 C108 442 138 424 168 430 C150 458 146 500 154 540 L160 600 Z" fill="url(#jacketGrad)"/>
+        <path d="M362 600 L380 470 C372 442 342 424 312 430 C330 458 334 500 326 540 L320 600 Z" fill="url(#jacketGrad)"/>
+        <path d="M168 430 C198 440 196 478 178 498 C198 486 220 462 214 436" fill="#e3a679" opacity="0.95"/>
+        <path d="M312 430 C282 440 284 478 302 498 C282 486 260 462 266 436" fill="#e3a679" opacity="0.95"/>
+      </svg>
+    </div>
+  </div>
+  <a href="#sobre-mi" class="hero__scroll" aria-label="Bajar a la siguiente sección">
+    <span></span>
+  </a>
+</section>
+
+<!-- ============ SOBRE MÍ ============ -->
+<section class="section section--light" id="sobre-mi">
+  <div class="container">
+    <p class="section__eyebrow" data-reveal>01 — Quién soy</p>
+    <h2 class="section__title" data-reveal>Sobre mí</h2>
+    <div class="about__grid">
+      <p class="about__lead" data-reveal>
+        Soy bombero profesional, padre de familia y entrenador de fútbol con especialidad en la formación de
+        porteros. Dos vocaciones, una misma exigencia: actuar con calma bajo presión, sostener protocolos
+        y responder por la seguridad y el crecimiento de otras personas. Esa disciplina de sala de máquinas
+        es la que llevo a la cancha cada día, formando jóvenes futbolistas con method y propósito, no solo
+        con repeticiones.
+      </p>
+      <ul class="about__roles" data-reveal>
+        <li><span>Bombero</span>profesional</li>
+        <li><span>Padre</span>de familia</li>
+        <li><span>Entrenador</span>de fútbol</li>
+        <li><span>Especialista</span>en porteros</li>
+        <li><span>Formador</span>de niños y jóvenes</li>
+      </ul>
+    </div>
+    <div class="values" data-reveal>
+      <div class="value"><span class="value__icon">🛡️</span>Disciplina</div>
+      <div class="value"><span class="value__icon">🧭</span>Liderazgo</div>
+      <div class="value"><span class="value__icon">🤝</span>Compromiso</div>
+      <div class="value"><span class="value__icon">⚙️</span>Trabajo en equipo</div>
+      <div class="value"><span class="value__icon">📋</span>Responsabilidad</div>
+      <div class="value"><span class="value__icon">🔥</span>Servicio</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILOSOFÍA ============ -->
+<section class="section section--dark" id="filosofia">
+  <div class="container">
+    <p class="section__eyebrow" data-reveal>02 — Cómo entreno</p>
+    <h2 class="section__title" data-reveal>Filosofía de entrenamiento</h2>
+    <p class="section__intro" data-reveal>Seis convicciones que sostienen cada sesión, cada plan y cada decisión dentro y fuera de la cancha.</p>
+    <ol class="creed" data-reveal>
+      <li><span class="creed__num">I</span>Formar personas antes que jugadores.</li>
+      <li><span class="creed__num">II</span>Desarrollar habilidades técnicas, tácticas, físicas y mentales.</li>
+      <li><span class="creed__num">III</span>Potenciar las capacidades individuales de cada deportista.</li>
+      <li><span class="creed__num">IV</span>Respetar los procesos de formación, sin atajos.</li>
+      <li><span class="creed__num">V</span>Generar confianza y liderazgo dentro del grupo.</li>
+      <li><span class="creed__num">VI</span>Crear deportistas integrales, listos para la vida y el juego.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ ESPECIALIDADES ============ -->
+<section class="section section--light" id="especialidades">
+  <div class="container">
+    <p class="section__eyebrow" data-reveal>03 — En qué trabajo</p>
+    <h2 class="section__title" data-reveal>Especialidades</h2>
+    <div class="specialties">
+      <article class="spec-card spec-card--primary" data-reveal>
+        <p class="spec-card__tag">Especialidad principal</p>
+        <h3>Entrenamiento de porteros</h3>
+        <p class="spec-card__desc">El arquero como último filtro y primer pase. Trabajo técnico, táctico y mental diseñado específicamente para la posición más exigente de la cancha.</p>
+        <ul class="spec-card__list">
+          <li>Técnica de atajada</li>
+          <li>Juego aéreo</li>
+          <li>Posicionamiento</li>
+          <li>Velocidad de reacción</li>
+          <li>Juego con los pies</li>
+          <li>Toma de decisiones</li>
+          <li>Preparación mental del arquero</li>
+        </ul>
+      </article>
+      <article class="spec-card" data-reveal>
+        <p class="spec-card__tag">Especialidad complementaria</p>
+        <h3>Entrenamiento personalizado</h3>
+        <p class="spec-card__desc">Planes individuales construidos a la medida de cada jugador, con trabajo específico según la posición que ocupa en el campo.</p>
+        <ul class="spec-card__list">
+          <li>Planes individuales</li>
+          <li>Mejoramiento técnico</li>
+          <li>Desarrollo físico</li>
+          <li>Preparación integral del jugador</li>
+        </ul>
+        <div class="spec-card__positions">
+          <span>Defensas</span><span>Mediocampistas</span><span>Delanteros</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ METODOLOGÍA ============ -->
+<section class="section section--dark" id="metodologia">
+  <div class="container">
+    <p class="section__eyebrow" data-reveal>04 — El proceso</p>
+    <h2 class="section__title" data-reveal>Metodología de trabajo</h2>
+    <p class="section__intro" data-reveal>Un mismo protocolo, paso a paso, para cada jugador que entra al proceso.</p>
+    <div class="method" data-reveal>
+      <div class="method__step"><span>01</span>Evaluación inicial del jugador</div>
+      <div class="method__step"><span>02</span>Definición de objetivos</div>
+      <div class="method__step"><span>03</span>Planificación individual</div>
+      <div class="method__step"><span>04</span>Entrenamiento técnico</div>
+      <div class="method__step"><span>05</span>Trabajo táctico</div>
+      <div class="method__step"><span>06</span>Preparación física</div>
+      <div class="method__step"><span>07</span>Desarrollo mental y emocional</div>
+      <div class="method__step"><span>08</span>Seguimiento y evaluación</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRAYECTORIA ============ -->
+<section class="section section--light" id="trayectoria">
+  <div class="container">
+    <p class="section__eyebrow" data-reveal>05 — Experiencia y formación</p>
+    <h2 class="section__title" data-reveal>Trayectoria</h2>
+    <div class="credentials" data-reveal>
+      <div class="credential"><h4>Bombero profesional</h4><p>Servicio activo, manejo de crisis y protocolos de alto riesgo.</p></div>
+      <div class="credential"><h4>Líder de equipos</h4><p>Coordinación bajo presión y trabajo en equipo en contextos exigentes.</p></div>
+      <div class="credential"><h4>Formador deportivo</h4><p>Acompañamiento integral de niños y jóvenes en su proceso deportivo.</p></div>
+      <div class="credential"><h4>Entrenador de fútbol</h4><p>Planificación y dirección de procesos de formación.</p></div>
+      <div class="credential"><h4>Especialista en arqueros</h4><p>Metodología técnica específica para la posición de portero.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MI LEGADO ============ -->
+<section class="section section--legacy" id="legado">
+  <div class="container">
+    <p class="section__eyebrow" data-reveal>06 — Mi legado</p>
+    <h2 class="section__title" data-reveal>Dos uniformes, una misma vocación</h2>
+    <div class="legacy" data-reveal>
+      <svg class="legacy__emblem" viewBox="0 0 520 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Emblema que une el casco de bombero y los guantes de portero">
+        <defs>
+          <linearGradient id="leftHalf" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#0D0D0F"/><stop offset="100%" stop-color="#3a1418"/>
+          </linearGradient>
+          <linearGradient id="rightHalf" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#3a1418"/><stop offset="100%" stop-color="#0D0D0F"/>
+          </linearGradient>
+        </defs>
+        <path d="M260 10 L500 60 V170 C500 240 390 285 260 295 C130 285 20 240 20 170 V60 Z" fill="url(#leftHalf)" opacity="0"/>
+        <path d="M20 60 L260 10 V295 C130 285 20 240 20 170 Z" fill="url(#leftHalf)"/>
+        <path d="M500 60 L260 10 V295 C390 285 500 240 500 170 Z" fill="url(#rightHalf)"/>
+        <line x1="260" y1="10" x2="260" y2="295" stroke="#C9A227" stroke-width="2"/>
+        <!-- helmet (left) -->
+        <path d="M150 150 C150 110 180 90 150 70 C190 60 215 90 215 120 L215 150 Z" fill="#8A8D91" opacity="0.9"/>
+        <path d="M105 150 H215 V165 H105 Z" fill="#C9A227"/>
+        <circle cx="160" cy="115" r="9" fill="#C9A227"/>
+        <!-- flame accent -->
+        <path d="M120 200 C112 185 118 172 128 165 C126 178 132 182 138 178 C140 192 132 204 120 200 Z" fill="#C9A227" opacity="0.85"/>
+        <!-- gloves (right) -->
+        <path d="M330 150 C326 130 336 116 352 116 C354 104 368 100 374 110 C380 100 394 104 392 118 C404 116 410 130 402 140 C410 150 404 166 388 166 H344 C334 166 328 158 330 150 Z" fill="#F5F4F2"/>
+        <path d="M340 166 L336 190 H384 L380 166 Z" fill="#8A8D91"/>
+        <!-- goal posts hint -->
+        <path d="M420 230 V140 H470 V230" fill="none" stroke="#C9A227" stroke-width="3" opacity="0.7"/>
+      </svg>
+      <p class="legacy__text">
+        Un casco protege vidas; unos guantes detienen goles. En el fondo, ambos exigen lo mismo: liderazgo
+        para decidir rápido, responsabilidad por quienes están a tu cargo y trabajo en equipo cuando el
+        resultado depende de todos. Llevo veinte minutos de protocolo de incendio a la misma cancha donde
+        enseño a un arquero a salir bien parado de la presión. Es la misma disciplina, distinto uniforme.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OBJETIVOS ============ -->
+<section class="section section--dark" id="objetivos">
+  <div class="container">
+    <p class="section__eyebrow" data-reveal>07 — Hacia dónde voy</p>
+    <h2 class="section__title" data-reveal>Objetivos profesionales</h2>
+    <div class="goals" data-reveal>
+      <div class="goal"><span class="goal__mark"></span>Obtener la Licencia A de la Federación Colombiana de Fútbol</div>
+      <div class="goal"><span class="goal__mark"></span>Continuar especializándome en entrenamiento de porteros</div>
+      <div class="goal"><span class="goal__mark"></span>Dirigir procesos de formación deportiva</div>
+      <div class="goal"><span class="goal__mark"></span>Contribuir al desarrollo del fútbol colombiano</div>
+      <div class="goal"><span class="goal__mark"></span>Crear proyectos de formación integral para jóvenes deportistas</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERÍA ============ -->
+<section class="section section--light" id="galeria">
+  <div class="container">
+    <p class="section__eyebrow" data-reveal>08 — Trabajo en cancha</p>
+    <h2 class="section__title" data-reveal>Galería</h2>
+    <p class="section__intro" data-reveal>Espacio reservado para fotografías de entrenamientos. Edítalo con tu propio material cuando lo tengas listo.</p>
+    <div class="gallery" data-reveal>
+      <div class="gallery__item"><span>Entrenamiento de porteros</span></div>
+      <div class="gallery__item"><span>Sesiones individuales</span></div>
+      <div class="gallery__item"><span>Entrenamientos grupales</span></div>
+      <div class="gallery__item"><span>Trabajo con niños y jóvenes</span></div>
+      <div class="gallery__item"><span>Ejercicios específicos</span></div>
+      <div class="gallery__item"><span>Canchas y escenarios</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="section section--contact" id="contacto">
+  <div class="container contact">
+    <div data-reveal>
+      <p class="section__eyebrow">09 — Hablemos</p>
+      <h2 class="section__title">Contacto</h2>
+      <p class="section__intro">¿Quieres un plan de entrenamiento para tu arquero o tu equipo? Escríbeme y lo conversamos.</p>
+    </div>
+    <div class="contact__cards" data-reveal>
+      <a class="contact__card" href="https://wa.me/573504205333" target="_blank" rel="noopener">
+        <span class="contact__label">WhatsApp</span>
+        <span class="contact__value">+57 350 420 5333</span>
+      </a>
+      <a class="contact__card" href="mailto:elkinrubianohernandez@gmail.com">
+        <span class="contact__label">Correo electrónico</span>
+        <span class="contact__value">elkinrubianohernandez@gmail.com</span>
+      </a>
+      <div class="contact__card contact__card--static">
+        <span class="contact__label">Ubicación</span>
+        <span class="contact__value">Envigado, Antioquia, Colombia</span>
+      </div>
+      <div class="contact__card contact__card--static">
+        <span class="contact__label">Redes sociales</span>
+        <span class="contact__value">Elkin Rubiano</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span class="crest crest--sm" aria-hidden="true">
+      <svg viewBox="0 0 60 68"><path d="M30 1 L58 12 V32 C58 50 46 61 30 67 C14 61 2 50 2 32 V12 Z"/><text x="30" y="42" text-anchor="middle">ER</text></svg>
+    </span>
+    <p>Elkin Rubiano — Entrenador de porteros &amp; formador deportivo · Envigado, Antioquia · <span id="year"></span></p>
+    <a href="#inicio" class="footer__top">Volver arriba ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
